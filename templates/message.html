@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Notification</title>
+  <link rel="stylesheet" href="./static/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="./static/fontawesome-free-6.1.1-web - Copie/css/all.min.css">
+</head>
+<body>
+  <head>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow" style="background: rgba(208, 94, 0, 0.9);">
+    <div class="container">
+      <a class="navbar-brand text-white" href="#"><h3>Votre<span class="text-black">plat</span></h3></a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+              aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">À propos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">Réservation</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  </head>
+  <p class="py-5"></p>
+  <div class="container text-center py-5">
+    <h1 style="color: rgba(208, 94, 0, 0.9);" class="py-3">Merci !</h1>
+  </div>
+
+<div class="container text-center">
+  <p>Votre réservation a bien été enregistrée avec succès.</p>
+  <a style="background: rgba(208, 94, 0, 0.9);" class="btn text-white" href="{{ url_for('bonjour') }}">OK</a>
+</div>
+
+    <script src="./static/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="./static/js/jquery.min.js"></script>
+</body>
+</html>
